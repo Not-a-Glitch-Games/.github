@@ -39,5 +39,5 @@
 - **Main Artist**: [An](https://www.youtube.com/@anonymousboi2698) [ᴳᴴ](https://github.com/anonymousboi91)
 - **Concept Artist**: [Scrambao](https://x.com/scrambao)
 - **Music Producer**: [Wengue](https://www.youtube.com/@wengyboi)
-- **Lead Visionary** [Lumi](https://www.youtube.com/@FerretLifeGaming) [ᴳᴴ]()
+- **Lead Visionary** [Lumi](https://www.youtube.com/@FerretLifeGaming) [ᴳᴴ](https://github.com/FerretLife)
 - **Hytale Team**: [TheAndromedaCat](https://github.com/TheAndromedaCat) [ᴳᴴ](https://github.com/TheAndromedaCat), [CD Breaker](https://github.com/CurseDBreaker) [ᴳᴴ](https://github.com/CurseDBreaker)
