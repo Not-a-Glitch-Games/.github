@@ -10,8 +10,10 @@
 
 ---
 
-## 🚀 Featured Projects & Games
-
+## 🎮 Featured Projects & Games
+- 🚀 **[SolarSim Civ](https://solarsim.fun)**
+  A space civilization simulator, being built for Sandbox, Singleplayer, Co-op, and online VS!
+  
 - Δ **[BLΔNK](https://gamejolt.com/games/blank/1024319)**  
   An RPG / action / bullet hell project on GameJolt.
 
